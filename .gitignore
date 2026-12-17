@@ -32,3 +32,11 @@ Thumbs.db
 desktop.ini
 .vscode/
 .idea/
+
+.build-tools/
+*.dat
+*.lock
+plan_settings.json
+*.csv
+!/runs.csv
+!/packaging/runs.csv
